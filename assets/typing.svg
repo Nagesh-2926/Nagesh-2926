@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="36" viewBox="0 0 400 36" font-family="Consolas,monospace" font-size="19" font-weight="600" fill="#13877c">
+<svg x="39.0" width="322.0" height="36" overflow="hidden">
+    <animate attributeName="width" values="0;322.0;322.0;0;0" keyTimes="0;0.095;0.299;0.33;1" dur="21s" begin="0s" repeatCount="indefinite"/>
+    <text x="0" y="24" textLength="322.0" lengthAdjust="spacingAndGlyphs">From sales data to forecasts</text>
+  </svg>
+  <rect x="39.0" y="8" width="2" height="20" visibility="hidden">
+    <animate attributeName="visibility" values="visible;hidden" keyTimes="0;0.332" dur="21s" begin="0s" repeatCount="indefinite" calcMode="discrete"/>
+    <animate attributeName="x" values="39.0;363.0;363.0;39.0;39.0" keyTimes="0;0.095;0.299;0.33;1" dur="21s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+<svg x="44.75" width="0" height="36" overflow="hidden">
+    <animate attributeName="width" values="0;310.5;310.5;0;0" keyTimes="0;0.095;0.299;0.33;1" dur="21s" begin="7s" repeatCount="indefinite"/>
+    <text x="0" y="24" textLength="310.5" lengthAdjust="spacingAndGlyphs">From video frames to counts</text>
+  </svg>
+  <rect x="44.75" y="8" width="2" height="20" visibility="hidden">
+    <animate attributeName="visibility" values="visible;hidden" keyTimes="0;0.332" dur="21s" begin="7s" repeatCount="indefinite" calcMode="discrete"/>
+    <animate attributeName="x" values="44.75;357.25;357.25;44.75;44.75" keyTimes="0;0.095;0.299;0.33;1" dur="21s" begin="7s" repeatCount="indefinite"/>
+  </rect>
+<svg x="33.25" width="0" height="36" overflow="hidden">
+    <animate attributeName="width" values="0;333.5;333.5;0;0" keyTimes="0;0.095;0.299;0.33;1" dur="21s" begin="14s" repeatCount="indefinite"/>
+    <text x="0" y="24" textLength="333.5" lengthAdjust="spacingAndGlyphs">From leads to sales workflows</text>
+  </svg>
+  <rect x="33.25" y="8" width="2" height="20" visibility="hidden">
+    <animate attributeName="visibility" values="visible;hidden" keyTimes="0;0.332" dur="21s" begin="14s" repeatCount="indefinite" calcMode="discrete"/>
+    <animate attributeName="x" values="33.25;368.75;368.75;33.25;33.25" keyTimes="0;0.095;0.299;0.33;1" dur="21s" begin="14s" repeatCount="indefinite"/>
+  </rect>
+</svg>

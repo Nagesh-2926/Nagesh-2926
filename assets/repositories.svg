@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="200" viewBox="0 0 780 200" font-family="Segoe UI,Arial,sans-serif" fill="#f5fdff">
+<title>Nagesh-2926 · Public repositories on 30 December 2026</title>
+<rect width="780" height="200" rx="13" fill="#0b2437"/>
+<path stroke="#315162" d="M275 24v152"/>
+<g font-size="21" font-weight="600"><text x="26" y="42">GitHub statistics</text><text x="300" y="42">Most used languages</text></g>
+<g font-size="16" fill="#c2dadf"><text x="26" y="71">30 Dec 2026</text><text x="300" y="71">By code size across 20 public, non-fork repositories</text></g>
+<g font-size="36" font-weight="600" fill="#68e6cd"><text x="26" y="133">22</text><text x="156" y="133">12</text></g>
+<g font-size="17" fill="#c2dadf"><text x="26" y="163">Public repos</text><text x="156" y="163">Languages</text></g>
+<rect x="300.00" y="90" width="225.33" height="12" rx="2" fill="#68e6cd"/><circle cx="305" cy="132" r="5" fill="#68e6cd"/><text x="317" y="137" font-size="16">JavaScript 50.0%</text>
+<rect x="527.33" y="90" width="103.44" height="12" rx="2" fill="#80bbff"/><circle cx="481" cy="132" r="5" fill="#80bbff"/><text x="493" y="137" font-size="16">Python 23.2%</text>
+<rect x="632.78" y="90" width="62.20" height="12" rx="2" fill="#b6a4fb"/><circle cx="624" cy="132" r="5" fill="#b6a4fb"/><text x="636" y="137" font-size="16">TypeScript 14.1%</text>
+<rect x="696.98" y="90" width="35.04" height="12" rx="2" fill="#fbc885"/><circle cx="305" cy="167" r="5" fill="#fbc885"/><text x="317" y="172" font-size="16">CSS 8.1%</text>
+<rect x="734.02" y="90" width="18.98" height="12" rx="2" fill="#8195a7"/><circle cx="481" cy="167" r="5" fill="#8195a7"/><text x="493" y="172" font-size="16">Other 4.6%</text>
+</svg>
